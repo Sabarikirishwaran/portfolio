@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en-AU" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#edf4fb">
+  <meta name="description" content="Sabarikirishwaran Ponnambalam, PhD researcher in mathematical physics and founder and CTO of Qrigid. Research, software, and selected projects.">
+  <title>QED · Sabarikirishwaran Ponnambalam</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css?v=release">
+  <script src="portfolio.js?v=release" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <nav class="wrap nav" aria-label="Main">
+      <a class="brand" href="#top" draggable="false" aria-label="Sabari, home"></a>
+      <div class="nav-links">
+        <a href="#research">Research</a>
+        <a href="#work">Work</a>
+        <a href="#journey">Journey</a>
+        <a href="#recognition">Awards</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap hero-layout">
+        <div class="intro">
+          <h1 id="name">Sabarikirishwaran<br>Ponnambalam</h1>
+          <p class="summary">I’m a <mark>PhD Fellow in Mathematical Physics</mark> and an experienced quantum machine learning engineer. I turn scientific problems into precise, verifiable algorithms.</p>
+          <p class="summary">I develop <mark>geometric and categorical deep learning</mark> methods to speed up scientific computing workflows. I also work on <mark>quantum optimisation</mark> and <mark>quantum simulation</mark>.</p>
+          <div class="links">
+            <a href="https://github.com/Sabarikirishwaran">GitHub</a>
+            <a href="https://scholar.google.com/citations?user=PvVtJucAAAAJ&amp;hl=en">Google Scholar</a>
+            <a href="https://www.linkedin.com/in/sabarikirishwaran">LinkedIn</a>
+          </div>
+        </div>
+        <aside class="identity" aria-label="Current roles">
+          <div class="portrait" role="img" aria-label="Portrait of Sabarikirishwaran Ponnambalam"></div>
+          <div class="role">
+            <strong>PhD Fellow</strong>
+            <span>Mathematical Physics</span>
+          </div>
+          <div class="role">
+            <strong><mark>Founder &amp; CTO</mark></strong>
+            <span><a class="company-link qrigid-profile" href="https://qrigid.com/">Qrigid <span aria-hidden="true">↗</span></a></span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="research" class="wrap research">
+      <div>
+        <h2><mark>Geometric deep learning</mark> for hydrogen storage</h2>
+        <p>At Griffith University, I’m developing geometric and categorical deep learning models to improve how machine-learned interatomic potentials (MLIPs), including <mark>MACE and UMA</mark>, predict hydrogen behaviour in <mark>high-entropy alloys</mark>. The challenge is local. Change the arrangement of metal atoms around a site and you can change where hydrogen settles and how easily it moves to the next site.</p>
+        <p>I use <mark>first-principles calculations</mark> to benchmark those predictions. The goal is to make the potentials reliable enough to screen alloy compositions for hydrogen storage.</p>
+        <a class="text-link" href="#publications">Selected publications <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="alloy">
+        <div class="stage" id="alloy-stage" hidden>
+          <canvas id="alloy-canvas" width="640" height="480" role="img" aria-label="Slowly rotating C14 cage with fixed metal sites and hydrogen migrating between highlighted tetrahedra." aria-describedby="alloy-description"></canvas>
+        </div>
+        <figcaption>
+          <div class="alloy-heading">C14 coordination cage</div>
+          <p id="alloy-description">The cage turns slowly to show its three-dimensional structure. Inside, hydrogen moves between highlighted tetrahedra.</p>
+          <ul class="alloy-legend" aria-label="Site colours" hidden>
+            <li class="site-a">A</li>
+            <li class="site-b1">B1</li>
+            <li class="site-b2">B2</li>
+            <li class="site-h">H</li>
+          </ul>
+          <div class="alloy-controls" hidden>
+            <button type="button" id="spin">Pause animation</button>
+            <button type="button" id="environment" aria-pressed="true">Centre bonds</button>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="work" class="work-section">
+      <div class="wrap section-pad">
+        <h2>Selected work</h2>
+        <article class="feature">
+          <div>
+            <h3>DelphiQ</h3>
+            <p class="meta">World Bank Climate Risk Challenge winner · Quantum World Congress 2025</p>
+          </div>
+          <div>
+            <p>Flood risk travels across a catchment. My team used rainfall and river-level data to build <mark>24–48 hour forecasts</mark>, then fed those forecasts into an optimisation model for allocating risk across places where floods can occur together.</p>
+            <p>The prototype gave insurers and reinsurers <mark>a way to test how they might share losses from correlated floods</mark>. Our follow-on work examined how forecast errors affect allocation decisions and what current quantum hardware can handle.</p>
+            <dl class="competition" aria-label="2025 Global Industry Challenge, all tracks">
+              <div><dt>Applicants</dt><dd>600+</dd></div>
+              <div><dt>Countries</dt><dd>60+</dd></div>
+              <div><dt>Finalist teams</dt><dd>28</dd></div>
+            </dl>
+            <div class="links">
+              <a href="https://github.com/Sabarikirishwaran/GIC2025-WorldBankTrack">DelphiQ on GitHub</a>
+              <a href="https://github.com/LeaCasse/hybrid-quantum-risk-minimisation">Follow-on code</a>
+              <a href="https://www.pqic.org/2025-challenge">Official Announcement</a>
+              <a href="https://leacasse.github.io/project/hybrid-quantum-risk-minimisation/">Technical write-up</a>
+            </div>
+          </div>
+        </article>
+        <article class="feature">
+          <div>
+            <h3>Qule</h3>
+            <p class="meta">First prize · QETCI Quantum Science and Technology Hackathon · 2022</p>
+          </div>
+          <div>
+            <p>My team combined <mark>a graph neural network and a quantum generative model</mark> to explore small molecules for drug discovery. Our hybrid model used over <mark>75% fewer parameters</mark> than its classical counterpart for the same task. The prototype also included a stage for optimising 3D structures.</p>
+            <dl class="competition" aria-label="2022 QETCI hackathon, all categories">
+              <div><dt>Ideas submitted</dt><dd>132</dd></div>
+              <div><dt>Prototypes submitted</dt><dd>37</dd></div>
+              <div><dt>Jury finalists</dt><dd>16</dd></div>
+            </dl>
+            <div class="links">
+              <a href="https://github.com/Sabarikirishwaran/QuMoGAN">QuMoGAN on GitHub</a>
+              <a href="https://qetci.org/report-on-the-quantum-science-and-technology-hackathon-2022/">Official Announcement</a>
+            </div>
+          </div>
+        </article>
+        <article class="feature">
+          <div>
+            <h3>Insurance fraud detection</h3>
+            <p class="meta">AI/ML Engineer · Cognizant</p>
+          </div>
+          <div>
+            <p>I designed, trained and tuned <mark>generative adversarial networks to detect fraud</mark> in travel insurance claims. Detection accuracy improved by <mark>over 10% in two months</mark>. Precision and recall each improved by <mark>over 15%</mark> in evaluations against the previous model.</p>
+          </div>
+        </article>
+
+        <details class="more-work" open>
+          <summary><mark>More engineering experience</mark></summary>
+          <div class="experience">
+            <article>
+              <h3><a class="company-link" href="https://qrigid.com/">Qrigid</a></h3>
+              <p class="meta"><mark>Founder &amp; CTO</mark> · Present</p>
+              <p>At <a class="company-link" href="https://qrigid.com/">Qrigid</a> <mark>I lead engineering</mark>. We completed Quantum Australia’s <mark>NewQ: Discovery Stage Pre-Accelerator</mark> and presented the venture at the Queensland quantum ecosystem’s <mark>Flip the Pitch</mark> event.</p>
+            </article>
+            <article>
+              <h3>Florence Quantum Labs</h3>
+              <p class="meta">Quantum machine learning consultant · 2024</p>
+              <p>I worked with forecasters to develop a <mark>quantum Fourier neural operator</mark> for modelling weather.</p>
+            </article>
+            <article>
+              <h3>Qubrid AI</h3>
+              <p class="meta">Quantum machine learning engineer · 2024</p>
+              <p>I developed <mark>Q-CTGAN</mark>, a hybrid architecture that uses a <mark>variational quantum eigensolver</mark> in the generator to produce synthetic tabular data. Our evaluation reported <mark>up to 20% greater data diversity</mark> and <mark>up to 15% higher statistical accuracy</mark>.</p>
+            </article>
+            <article>
+              <h3>Xerago</h3>
+              <p class="meta">Full-stack developer · 2019–2020</p>
+              <p>I built and deployed <mark>web applications and their server-side APIs</mark>.</p>
+            </article>
+            <article>
+              <h3>Accenture</h3>
+              <p class="meta">Automation engineer · 2017–2019</p>
+              <p>I built <mark>Python and Java</mark> tools to resolve incomplete insurance claims in production, saving <mark>5–7 hours of manual work a week</mark>.</p>
+            </article>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="journey" class="wrap section-pad">
+      <h2>Education and exchanges</h2>
+      <div class="journey-layout">
+        <p class="journey-lead">I’ve studied and worked in research groups across <mark>India, Japan, Thailand, Taiwan and Australia</mark>.</p>
+        <div class="timeline">
+          <details open>
+            <summary><span>Australia <small>2024–present</small></span><strong>Griffith University</strong></summary>
+            <p>PhD in Sciences, with research in mathematical physics and hydrogen storage in high-entropy alloys.</p>
+          </details>
+          <details>
+            <summary><span>Taiwan <small>Aug 2022–Feb 2023</small></span><strong>Feng Chia University</strong></summary>
+            <p>Exchange student at the Institute of Green Products. I completed a <mark>six-month research internship</mark> through the Taiwan Experience Education Program (TEEP).</p>
+          </details>
+          <details>
+            <summary><span>Thailand <small>2021–2023</small></span><strong>Maejo University</strong></summary>
+            <p>Master’s by Research in Renewable Energy Engineering. My thesis investigated graphene nanoribbon photoanodes for natural dye-sensitised solar cells.</p>
+          </details>
+          <details>
+            <summary><span>Japan <small>Aug–Sep 2015</small></span><strong>Shizuoka University</strong></summary>
+            <p>Student exchange during my undergraduate degree in nanotechnology.</p>
+          </details>
+          <details>
+            <summary><span>India <small>Jul–Dec 2014</small></span><strong>Centre for Materials for Electronics Technology</strong></summary>
+            <p>Research Intern, Nanotechnology.</p>
+          </details>
+          <details>
+            <summary><span>India <small>2012–2016</small></span><strong>SRM University</strong></summary>
+            <p>BTech in Nanotechnology. I used first-principles methods to study defects and lattice instabilities in graphene.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="recognition" class="recognition">
+      <div class="wrap section-pad">
+        <h2>Awards and recognition</h2>
+        <div class="award-layout">
+          <ul class="awards">
+            <li><strong>Antler Residency</strong><span><mark>Selected for the founder cohort</mark></span></li>
+            <li><strong>NewQ: Discovery Stage Pre-Accelerator</strong><span><mark>Completed with <a class="company-link" href="https://qrigid.com/">Qrigid</a></mark> · <a href="https://www.linkedin.com/posts/newq-quantumaustralia-quantumtechnology-share-7521402234262347777-urjf/">Quantum Australia</a></span></li>
+            <li><strong>World Bank Climate Risk Challenge</strong><span><mark>Winner with DelphiQ</mark> · Global Industry Challenge 2025</span></li>
+            <li><strong>Quantum Science and Technology Hackathon</strong><span><mark>First prize with Qule</mark> · QETCI 2022</span></li>
+            <li><strong><a href="https://www.griffith.edu.au/research-study/scholarships/guiprs">Griffith University International Postgraduate Research Scholarship (GUIPRS)</a></strong><span>PhD tuition fee scholarship · July 2024</span></li>
+            <li><strong><a href="https://www.griffith.edu.au/research-study/scholarships/guprs">Griffith University Postgraduate Research Scholarship (GUPRS)</a></strong><span>PhD living stipend scholarship · July 2024</span></li>
+          </ul>
+          <ul class="awards">
+            <li><strong>Innovative &amp; Sustainable Technology</strong><span><mark>Silver award</mark> · Vanung University, Taiwan</span></li>
+            <li><strong>Technobiz Plan Proposal</strong><span>Runner-up · IEEE CCEM 2022</span></li>
+            <li><strong>23rd AAACU Biennial Conference</strong><span>Best Paper Award</span></li>
+            <li><strong>IBA-SUMBio22</strong><span>Best oral presentation · Malaysia</span></li>
+            <li><strong>Research funding</strong><span>Maejo University Master’s Research Scholarship · Taiwan Experience Education Program Fellowship</span></li>
+            <li><strong>Industry recognition</strong><span>Cognizant Spotlight Recognition · Accenture Zenith Award</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications" class="wrap section-pad">
+      <h2>Selected publications</h2>
+      <ul class="publication-list">
+        <li>
+          <a class="paper-title" href="https://doi.org/10.65109/CYHA2042">BusEnv: A Multi-agent Reinforcement Learning Environment and Benchmark for Urban Public Transportation</a>
+          <p class="publication-meta">
+            <span class="publication-venue">IFAAMAS · International Conference on Autonomous Agents and Multiagent Systems (AAMAS)</span>
+            <time datetime="2026">2026</time>
+            <a href="https://openalex.org/W7162239894" aria-label="0 citations for BusEnv on OpenAlex">0 citations</a>
+          </p>
+        </li>
+        <li>
+          <a class="paper-title" href="https://doi.org/10.1109/QCE65121.2025.00199">Quantum Reupload Units: A Scalable and Expressive Approach for Time Series Learning</a>
+          <p class="publication-meta">
+            <span class="publication-venue">IEEE · International Conference on Quantum Computing and Engineering (QCE)</span>
+            <time datetime="2025">2025</time>
+            <a href="https://openalex.org/W4416874898" aria-label="2 citations for Quantum Reupload Units on OpenAlex">2 citations</a>
+          </p>
+        </li>
+        <li>
+          <a class="paper-title" href="https://doi.org/10.1007/s12649-022-02030-2">Effects of Natural Dye Solvent Extraction on the Efficiency of Dye-Sensitive Solar Cells from the Leaf Biomass of <i>Sandoricum koetjape</i> and <i>Syzygium samarangense</i></a>
+          <p class="publication-meta">
+            <span class="publication-venue">Springer Nature · Waste and Biomass Valorization</span>
+            <time datetime="2023">2023</time>
+            <a href="https://link.springer.com/journal/12649" aria-label="2025 impact factor for Waste and Biomass Valorization">Impact factor 3.1</a>
+            <a href="https://openalex.org/W4313650557" aria-label="11 citations for the solar-cell paper on OpenAlex">11 citations</a>
+          </p>
+        </li>
+        <li>
+          <a class="paper-title" href="https://doi.org/10.1016/j.carbon.2022.03.011">Investigating the role of ultrasound in improving the photocatalytic ability of CQD decorated boron-doped g-C₃N₄ for tetracycline degradation and first-principles study of nitrogen-vacancy formation</a>
+          <p class="publication-meta">
+            <span class="publication-venue">Elsevier · Carbon</span>
+            <time datetime="2022">2022</time>
+            <a href="https://www.sciencedirect.com/journal/carbon/about/insights" aria-label="2025 impact factor for Carbon">Impact factor 12.7</a>
+            <a href="https://openalex.org/W4221005436" aria-label="117 citations for the Carbon paper on OpenAlex">117 citations</a>
+          </p>
+        </li>
+        <li>
+          <a class="paper-title" href="https://doi.org/10.1088/1361-6528/aa82a8">Ag nanoparticle decorated molybdenum oxide structures: growth, characterization, DFT studies and their application to enhanced field emission</a>
+          <p class="publication-meta">
+            <span class="publication-venue">IOP Publishing · Nanotechnology</span>
+            <time datetime="2017">2017</time>
+            <a href="https://iopscience.iop.org/journal/0957-4484/page/about-the-journal" aria-label="2025 impact factor for Nanotechnology">Impact factor 2.9</a>
+            <a href="https://openalex.org/W2741800391" aria-label="16 citations for the Nanotechnology paper on OpenAlex">16 citations</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills" class="wrap section-pad skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Python &amp; PyTorch</li>
+        <li>Geometric &amp; categorical deep learning</li>
+        <li>Machine-learned interatomic potentials</li>
+        <li>DFT with VASP &amp; Quantum ESPRESSO</li>
+        <li>Qiskit &amp; PennyLane</li>
+        <li>Quantum optimisation &amp; simulation</li>
+        <li>Node.js &amp; API development</li>
+        <li>AWS Braket &amp; SageMaker</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-layout">
+      <span>Sabarikirishwaran Ponnambalam</span>
+      <div class="links">
+        <a href="https://github.com/Sabarikirishwaran">GitHub</a>
+        <a href="https://scholar.google.com/citations?user=PvVtJucAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/sabarikirishwaran">LinkedIn</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+
